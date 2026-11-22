@@ -1,8 +1,8 @@
 {
-  "built_utc": "2026-11-04T01:03:26.234855+00:00",
-  "built_et": "2026-11-03 20:03 EST",
+  "built_utc": "2026-11-21T14:43:17.724733+00:00",
+  "built_et": "2026-11-21 09:43 EST",
   "approved": true,
-  "public": false,
+  "public": true,
   "deployed": false,
   "pages": [
     "404.html",
@@ -11,10 +11,9 @@
     "assets/brad.jpg",
     "index.html",
     "newsletter.html",
-    "writing.html",
-    "writing/dont-start-with-the-habit.html"
+    "writing.html"
   ],
-  "posts": 1,
+  "posts": 0,
   "newsletter_provider": "beehiiv",
   "unreviewed_blocks": [
     "about closing",
@@ -25,7 +24,6 @@
     "ai closing",
     "ai intro",
     "ai why",
-    "article subscribe line",
     "hero secondary link",
     "hero subhead",
     "home about card",
@@ -33,10 +31,10 @@
     "newsletter privacy line",
     "newsletter whats in it",
     "pillars tagline",
-    "writing empty filter",
     "writing intro"
   ],
   "warnings": [
-    "stale file left behind (mount blocks delete): site/.DS_Store"
+    "stale file left behind (mount blocks delete): site/.DS_Store",
+    "stale file left behind (mount blocks delete): site/writing/dont-start-with-the-habit.html"
   ]
 }
