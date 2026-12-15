@@ -1,6 +1,6 @@
 {
-  "built_utc": "2026-11-21T14:43:17.724733+00:00",
-  "built_et": "2026-11-21 09:43 EST",
+  "built_utc": "2026-12-04T19:21:48.089545+00:00",
+  "built_et": "2026-12-04 14:21 EST",
   "approved": true,
   "public": true,
   "deployed": false,
@@ -34,7 +34,6 @@
     "writing intro"
   ],
   "warnings": [
-    "stale file left behind (mount blocks delete): site/.DS_Store",
-    "stale file left behind (mount blocks delete): site/writing/dont-start-with-the-habit.html"
+    "stale file left behind (mount blocks delete): site/.DS_Store"
   ]
 }
