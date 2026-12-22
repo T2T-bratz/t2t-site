@@ -1,6 +1,6 @@
 {
-  "built_utc": "2026-12-04T19:21:48.089545+00:00",
-  "built_et": "2026-12-04 14:21 EST",
+  "built_utc": "2026-12-22T14:19:11.167380+00:00",
+  "built_et": "2026-12-22 09:19 EST",
   "approved": true,
   "public": true,
   "deployed": false,
@@ -8,8 +8,12 @@
     "404.html",
     "about.html",
     "ai.html",
+    "assets/brad-cutout.webp",
     "assets/brad.jpg",
+    "assets/share-default.png",
+    "assets/share-dont-start-with-the-habit.png",
     "index.html",
+    "links.html",
     "newsletter.html",
     "writing.html"
   ],
@@ -30,10 +34,9 @@
     "newsletter pitch",
     "newsletter privacy line",
     "newsletter whats in it",
-    "pillars tagline",
     "writing intro"
   ],
   "warnings": [
-    "stale file left behind (mount blocks delete): site/.DS_Store"
+    "links page: no address yet for 'Working On It', so its button is not shown"
   ]
 }
